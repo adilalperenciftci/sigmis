@@ -1,0 +1,271 @@
+rule_id	title	author	source
+01aeb693-138d-49d2-9403-c4f52d7d3d62	RDP Connection Allowed Via Netsh.EXE	Sander Wiebing	rules/windows/process_creation/proc_creation_win_netsh_fw_allow_rdp.yml
+01d2e2a1-5f09-44f7-9fc1-24faa7479b6d	Uncommon Svchost Parent Process	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_svchost_uncommon_parent_process.yml
+02d1d718-dd13-41af-989d-ea85c7fab93f	Rare Remote Thread Creation By Uncommon Source Image	Perez Diego (@darkquassar), oscd.community	rules/windows/create_remote_thread/create_remote_thread_win_susp_relevant_source_image.yml
+058f4380-962d-40a5-afce-50207d36d7e2	HackTool - CrackMapExec Execution Patterns	Thomas Patzke	rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_execution_patterns.yml
+05a2ab7e-ce11-4b63-86db-ab32e763e11d	MMC Spawning Windows Shell	Karneades, Swisscom CSIRT	rules/windows/process_creation/proc_creation_win_mmc_susp_child_process.yml
+06b401f4-107c-4ff9-947f-9ec1e7649f1e	Potential Arbitrary Command Execution Via FTP.EXE	Victor Sergeev, oscd.community	rules/windows/process_creation/proc_creation_win_ftp_arbitrary_command_execution.yml
+08249dc0-a28d-4555-8ba5-9255a198e08c	Local Network Connection Initiated By Script Interpreter	frack113	rules/windows/network_connection/net_connection_win_wscript_cscript_local_connection.yml
+092bc4b9-3d1d-43b4-a6b4-8c8acd83522f	PowerShell Core DLL Loaded By Non PowerShell Process	Tom Kern, oscd.community, Natalia Shornikova, Tim Shelton, Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)	rules/windows/image_load/image_load_dll_system_management_automation_susp_load.yml
+0955e4e1-c281-4fb9-9ee1-5ee7b4b754d2	Use of Pcalua For Execution	Nasreddine Bencherchali (Nextron Systems), E.M. Anhaus (originally from Atomic Blue Detections, Endgame), oscd.community	rules/windows/process_creation/proc_creation_win_lolbin_pcalua.yml
+09706624-b7f6-455d-9d02-adee024cee1d	HackTool - CobaltStrike BOF Injection Pattern	Christian Burkard (Nextron Systems)	rules/windows/process_access/proc_access_win_hktl_cobaltstrike_bof_injection_pattern.yml
+0a98a10c-685d-4ab0-bddc-b6bdd1d48458	Uncommon Userinit Child Process	Tom Ueltschi (@c_APT_ure), Tim Shelton	rules/windows/process_creation/proc_creation_win_userinit_uncommon_child_processes.yml
+0badd08f-c6a3-4630-90d3-6875cca440be	User Logoff Event	frack113	rules/windows/builtin/security/win_security_user_logoff.yml
+0cbe38c0-270c-41d9-ab79-6e5a9a669290	Trusted Path Bypass via Windows Directory Spoofing	Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/image_load/image_load_win_trusted_path_bypass.yml
+0ef56343-059e-4cb6-adc1-4c3c967c5e46	Suspicious Execution of Systeminfo	frack113	rules/windows/process_creation/proc_creation_win_systeminfo_execution.yml
+0f06a3a5-6a09-413f-8743-e6cf35561297	WMI Event Subscription	Tom Ueltschi (@c_APT_ure)	rules/windows/wmi_event/sysmon_wmi_event_subscription.yml
+0f63e1ef-1eb9-4226-9d54-8927ca08520a	Admin User Remote Logon	juju4	rules/windows/builtin/security/account_management/win_security_admin_rdp_login.yml
+100ef69e-3327-481c-8e5c-6d80d9507556	Important Windows Eventlog Cleared	Florian Roth (Nextron Systems), Tim Shelton, Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/system/microsoft_windows_eventlog/win_system_susp_eventlog_cleared.yml
+10c14723-61c7-4c75-92ca-9af245723ad2	HackTool - Potential Impacket Lateral Movement Activity	Ecco, oscd.community, Jonhnathan Ribeiro, Tim Rauch	rules/windows/process_creation/proc_creation_win_hktl_impacket_lateral_movement.yml
+1228c958-e64e-4e71-92ad-7d429f4138ba	Script Interpreter Execution From Suspicious Folder	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_script_exec_from_env_folder.yml
+12ba6a38-adb3-4d6b-91ba-a7fb248e3199	Password Policy Enumerated	Zach Mathis	rules/windows/builtin/security/win_security_password_policy_enumerated.yml
+152f3630-77c1-4284-bcc0-4cc68ab2f6e7	Shell Open Registry Keys Manipulation	Christian Burkard (Nextron Systems)	rules/windows/registry/registry_event/registry_event_shell_open_keys_manipulation.yml
+15619216-e993-4721-b590-4c520615a67d	Potential Meterpreter/CobaltStrike Activity	Teymur Kheirkhabarov, Ecco, Florian Roth	rules/windows/process_creation/proc_creation_win_hktl_meterpreter_getsystem.yml
+16c37b52-b141-42a5-a3ea-bbe098444397	Suspect Svchost Activity	David Burkett, @signalblur	rules/windows/process_creation/proc_creation_win_svchost_execution_with_no_cli_flags.yml
+16f5d8ca-44bd-47c8-acbe-6fc95a16c12f	RottenPotato Like Attack Pattern	@SBousseaden, Florian Roth	rules/windows/builtin/security/account_management/win_security_susp_rottenpotato.yml
+1723e720-616d-4ddc-ab02-f7e3685a4713	Rundll32 Spawned Via Explorer.EXE	CD_ROM_	rules/windows/process_creation/proc_creation_win_rundll32_parent_explorer.yml
+178e615d-e666-498b-9630-9ed363038101	Elevated System Shell Spawned From Uncommon Parent Location	frack113, Tim Shelton (update fp)	rules/windows/process_creation/proc_creation_win_susp_elevated_system_shell_uncommon_parent.yml
+17d619c1-e020-4347-957e-1d1207455c93	Active Directory Replication from Non Machine Account - DcSync Indicator	Roberto Rodriguez @Cyb3rWard0g	rules/windows/builtin/security/win_security_ad_replication_non_machine_account.yml
+192a0330-c20b-4356-90b6-7b7049ae0b87	Successful Overpass the Hash Attempt	Roberto Rodriguez (source), Dominik Schaudel (rule)	rules/windows/builtin/security/account_management/win_security_overpass_the_hash.yml
+1a5c46e9-f32f-42f7-b2bc-6e9084db7fbf	Trust Access Disable For VBApplications	Trent Liffick (@tliffick), Nasreddine Bencherchali (Nextron Systems)	rules/windows/registry/registry_set/registry_set_office_access_vbom_tamper.yml
+1ca6bd18-0ba0-44ca-851c-92ed89a61085	UAC Bypass Using Consent and Comctl32 - Process	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_consent_comctl32.yml
+1d61f71d-59d2-479e-9562-4ff5f4ead16b	Suspicious Service Installation	pH-T (Nextron Systems), Florian Roth (Nextron Systems)	rules/windows/builtin/system/service_control_manager/win_system_service_install_susp.yml
+1e53dd56-8d83-4eb4-a43e-b790a05510aa	Always Install Elevated MSI Spawned Cmd And Powershell	Teymur Kheirkhabarov (idea), Mangatas Tondang (rule), oscd.community	rules/windows/process_creation/proc_creation_win_susp_elavated_msi_spawned_shell.yml
+1e59c230-6670-45bf-83b0-98903780607e	Gpscript Execution	frack113	rules/windows/process_creation/proc_creation_win_lolbin_gpscript.yml
+20d96d95-5a20-4cf1-a483-f3bda8a7c037	Add or Remove Computer from DC	frack113	rules/windows/builtin/security/win_security_add_remove_computer.yml
+20f0ee37-5942-4e45-b7d5-c5b5db9df5cd	CurrentVersion Autorun Keys Modification	Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split)	rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_currentversion.yml
+218d2855-2bba-4f61-9c85-81d0ea63ac71	MSSQL Server Failed Logon	Nasreddine Bencherchali (Nextron Systems), j4son	rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon.yml
+221b251a-357a-49a9-920a-271802777cc0	Potential Process Reconnaissance via Wmic.EXE	frack113	rules/windows/process_creation/proc_creation_win_wmic_recon_process.yml
+24e3e58a-646b-4b50-adef-02ef935b9fc8	Hacktool Execution - Imphash	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_hktl_execution_via_imphashes.yml
+259e5a6a-b8d2-4c38-86e2-26c5e651361d	PsExec Service File Creation	Thomas Patzke	rules/windows/file/file_event/file_event_win_sysinternals_psexec_service.yml
+25ffa65d-76d8-4da5-a832-3f2b0136e133	PUA - Sysinternal Tool Execution - Registry	Markus Neis	rules/windows/registry/registry_set/registry_set_pua_sysinternals_execution_via_eula.yml
+2617e7ed-adb7-40ba-b0f3-8f9945fe6c09	Suspicious SYSTEM User Process Creation	Florian Roth (Nextron Systems), David ANDRE (additional keywords)	rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml
+2632954e-db1c-49cb-9936-67d1ef1d17d2	Addition of SID History to Active Directory Object	Thomas Patzke, @atc_project (improvements)	rules/windows/builtin/security/win_security_susp_add_sid_history.yml
+26481afe-db26-4228-b264-25a29fe6efc7	Uncommon Service Installation Image Path	Florian Roth (Nextron Systems)	rules/windows/builtin/system/service_control_manager/win_system_service_install_uncommon.yml
+2704ab9e-afe2-4854-a3b1-0c0706d03578	HackTool - Dumpert Process Dumper Execution	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_hktl_dumpert.yml
+28208707-fe31-437f-9a7f-4b1108b94d2e	Suspicious Startup Folder Persistence	Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/file/file_event/file_event_win_susp_startup_folder_persistence.yml
+2a072a96-a086-49fa-bcb5-15cc5a619093	Start Windows Service Via Net.EXE	Timur Zinniatullin, Daniil Yugoslavskiy, oscd.community	rules/windows/process_creation/proc_creation_win_net_start_service.yml
+2aa0a6b4-a865-495b-ab51-c28249537b75	Startup Folder File Write	Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)	rules/windows/file/file_event/file_event_win_startup_folder_file_write.yml
+2c28c248-7f50-417a-9186-a85b223010ee	Wscript Shell Run In CommandLine	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_mshta_inline_vbscript.yml
+2c99737c-585d-4431-b61a-c911d86ff32f	Powerview Add-DomainObjectAcl DCSync AD Extend Right	Samir Bousseaden, Roberto Rodriguez @Cyb3rWard0g, oscd.community, Tim Shelton, Maxence Fossat	rules/windows/builtin/security/win_security_account_backdoor_dcsync_rights.yml
+2d3cdeec-c0db-45b4-aa86-082f7eb75701	Microsoft IIS Service Account Password Dumped	Tim Rauch, Janantha Marasinghe, Elastic (original idea)	rules/windows/process_creation/proc_creation_win_iis_appcmd_service_account_password_dumped.yml
+322ed9ec-fcab-4f67-9a34-e7c6aef43614	New Port Forwarding Rule Added Via Netsh.EXE	Florian Roth (Nextron Systems), omkar72, oscd.community, Swachchhanda Shrawan Poudel	rules/windows/process_creation/proc_creation_win_netsh_port_forwarding.yml
+32e19d25-4aed-4860-a55a-be99cb0bf7ed	Possible DC Shadow Attack	Ilyas Ochkov, oscd.community, Chakib Gzenayi (@Chak092), Hosni Mribah	rules/windows/builtin/security/win_security_possible_dc_shadow.yml
+35ba1d85-724d-42a3-889f-2e2362bcaf23	AD Privileged Users or Groups Reconnaissance	Samir Bousseaden	rules/windows/builtin/security/win_security_account_discovery.yml
+36480ae1-a1cb-4eaa-a0d6-29801d7e9142	Potential Defense Evasion Via Binary Rename	Matthew Green @mgreen27, Ecco, James Pemberton @4A616D6573, oscd.community, Andreas Hunkeler (@Karneades)	rules/windows/process_creation/proc_creation_win_renamed_binary.yml
+36803969-5421-41ec-b92f-8500f79c23b0	Potential Persistence Via GlobalFlags	Karneades, Jonhnathan Ribeiro, Florian Roth	rules/windows/registry/registry_set/registry_set_persistence_globalflags.yml
+396f6630-f3ac-44e3-bfc8-1b161bc00c4e	Suspicious Child Process Of Wermgr.EXE	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wermgr_susp_child_process.yml
+39ed3c80-e6a1-431b-9df3-911ac53d08a7	UAC Bypass Using NTFS Reparse Point - Process	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_ntfs_reparse_point.yml
+3a6586ad-127a-4d3b-a677-1e6eacdf8fde	Windows Shell/Scripting Processes Spawning Suspicious Programs	Florian Roth (Nextron Systems), Tim Shelton	rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml
+3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55	RunMRU Registry Key Deletion - Registry	Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/registry/registry_delete/registry_delete_runmru.yml
+3c89a1e8-0fba-449e-8f1b-8409d6267ec8	Suspicious Process Created Via Wmic.EXE	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wmic_susp_process_creation.yml
+3d7679bd-0c00-440c-97b0-3f204273e6c7	New Process Created Via Taskmgr.EXE	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_taskmgr_susp_child_process.yml
+3f3f3506-1895-401b-9cc3-e86b16e630d0	Potential Direct Syscall of NtOpenProcess	Christian Burkard (Nextron Systems), Tim Shelton (FP)	rules/windows/process_access/proc_access_win_susp_direct_ntopenprocess_call.yml
+3f6b7b62-61aa-45db-96bd-9c31b36b653c	RDP Sensitive Settings Changed	Samir Bousseaden, David ANDRE, Roberto Rodriguez @Cyb3rWard0g, Nasreddine Bencherchali	rules/windows/registry/registry_set/registry_set_terminal_server_tampering.yml
+4096a49c-7de4-4da0-a230-c66ccd56ea5a	Suspicious PowerShell Get Current User	frack113	rules/windows/powershell/powershell_script/posh_ps_susp_get_current_user.yml
+40f9af16-589d-4984-b78d-8c2aec023197	Potential UAC Bypass Via Sdclt.EXE	Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)	rules/windows/process_creation/proc_creation_win_uac_bypass_sdclt.yml
+41504465-5e3a-4a5b-a5b4-2a0baadd4463	PsExec Tool Execution From Suspicious Locations - PipeName	Nasreddine Bencherchali (Nextron Systems)	rules/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe_susp_location.yml
+41ca393d-538c-408a-ac27-cf1e038be80c	Directory Removal Via Rmdir	frack113	rules/windows/process_creation/proc_creation_win_cmd_rmdir_execution.yml
+4281cb20-2994-4580-aa63-c8b86d019934	Hiding Files with Attrib.exe	Sami Ruohonen	rules/windows/process_creation/proc_creation_win_attrib_hiding_files.yml
+45545954-4016-43c6-855e-eae8f1c369dc	Protected Storage Service Access	Roberto Rodriguez @Cyb3rWard0g	rules/windows/builtin/security/win_security_protected_storage_service_access.yml
+460479f3-80b7-42da-9c43-2cc1d54dbccd	Creation of a Local Hidden User Account by Registry	Christian Burkard (Nextron Systems)	rules/windows/registry/registry_event/registry_event_add_local_hidden_user.yml
+46dd5308-4572-4d12-aa43-8938f0184d4f	Bypass UAC Using DelegateExecute	frack113	rules/windows/registry/registry_set/registry_set_bypass_uac_using_delegateexecute.yml
+4782eb5a-a513-4523-a0ac-f3082b26ac5c	Mshtml.DLL RunHTMLApplication Suspicious Usage	Nasreddine Bencherchali (Nextron Systems), Florian Roth (Nextron Systems), Josh Nickels, frack113, Zaw Min Htun (ZETA)	rules/windows/process_creation/proc_creation_win_rundll32_mshtml_runhtmlapplication.yml
+48437c39-9e5f-47fb-af95-3d663c3f2919	UAC Disabled	frack113	rules/windows/registry/registry_set/registry_set_uac_disable.yml
+48a61b29-389f-4032-b317-b30de6b95314	Suspicious Plink Port Forwarding	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_plink_port_forwarding.yml
+49f2f17b-b4c8-4172-a68b-d5bf95d05130	UAC Bypass via ICMLuaUtil	Florian Roth (Nextron Systems), Elastic (idea)	rules/windows/process_creation/proc_creation_win_uac_bypass_icmluautil.yml
+4a1b6da0-d94f-4fc3-98fc-2d9cb9e5ee76	Potentially Suspicious AccessMask Requested From LSASS	Roberto Rodriguez, Teymur Kheirkhabarov, Dimitrios Slamaris, Mark Russinovich, Aleksey Potapov, oscd.community (update)	rules/windows/builtin/security/win_security_susp_lsass_dump_generic.yml
+4a5f5a5e-ac01-474b-9b4e-d61298c9df1d	PowerShell as a Service in Registry	oscd.community, Natalia Shornikova	rules/windows/registry/registry_set/registry_set_powershell_as_service.yml
+4aa6040b-3f28-44e3-a769-9208e5feb5ec	Suspicious Rundll32 Execution With Image Extension	Hieu Tran	rules/windows/process_creation/proc_creation_win_rundll32_susp_execution_with_image_extension.yml
+4ac47ed3-44c2-4b1f-9d51-bf46e8914126	TrustedPath UAC Bypass Pattern	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_trustedpath.yml
+4b60e6f2-bf39-47b4-b4ea-398e33cfe253	CMSTP UAC Bypass via COM Object Access	Nik Seetharaman, Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_cmstp_com_object_access.yml
+4b991083-3d0e-44ce-8fc4-b254025d8d4b	Unusual Parent Process For Cmd.EXE	Tim Rauch, Elastic (idea)	rules/windows/process_creation/proc_creation_win_cmd_unusual_parent.yml
+4ebc877f-4612-45cb-b3a5-8e3834db36c9	Webshell Hacking Activity Patterns	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_webshell_hacking.yml
+4fc0deee-0057-4998-ab31-d24e46e0aba4	Potential System DLL Sideloading From Non System Locations	Nasreddine Bencherchali (Nextron Systems)	rules/windows/image_load/image_load_side_load_from_non_system_location.yml
+502b42de-4306-40b4-9596-6f590c81f073	Local Accounts Discovery	Timur Zinniatullin, Daniil Yugoslavskiy, oscd.community	rules/windows/process_creation/proc_creation_win_susp_local_system_owner_account_discovery.yml
+503d581c-7df0-4bbe-b9be-5840c0ecc1fc	UAC Bypass Using ChangePK and SLUI	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_changepk_slui.yml
+509e84b9-a71a-40e0-834f-05470369bd1e	Default RDP Port Changed to Non Standard Port	frack113	rules/windows/registry/registry_set/registry_set_change_rdp_port.yml
+517490a7-115a-48c6-8862-1a481504d5a8	Potential Shim Database Persistence via Sdbinst.EXE	Markus Neis	rules/windows/process_creation/proc_creation_win_sdbinst_shim_persistence.yml
+51e33403-2a37-4d66-a574-1fda1782cc31	RDP Login from Localhost	Thomas Patzke	rules/windows/builtin/security/account_management/win_security_rdp_localhost_login.yml
+526be59f-a573-4eea-b5f7-f0973207634d	Process Creation Attempt via Wmic.EXE	Michael Haag, Florian Roth (Nextron Systems), juju4, oscd.community	rules/windows/process_creation/proc_creation_win_wmic_process_creation.yml
+52753ea4-b3a0-4365-910d-36cff487b789	Hijack Legit RDP Session to Move Laterally	Samir Bousseaden	rules/windows/file/file_event/file_event_win_tsclient_filewrite_startup.yml
+52cad028-0ff0-4854-8f67-d25dfcbc78b4	HTML Help HH.EXE Suspicious Child Process	Maxim Pavlunin, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_hh_html_help_susp_child_process.yml
+536e2947-3729-478c-9903-745aaffe60d2	Suspicious PowerShell Invocations - Specific - ProcessCreation	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_powershell_invocation_specific.yml
+53ad8e36-f573-46bf-97e4-15ba5bf4bb51	Password Change on Directory Service Restore Mode (DSRM) Account	Thomas Patzke	rules/windows/builtin/security/win_security_susp_dsrm_password_change.yml
+5594e67a-7f92-4a04-b65d-1a42fd824a60	MSI Installation From Web	Stamatis Chatzimangou	rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml
+5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d	Cmd Launched with Hidden Start Flags to Suspicious Targets	Vladan Sekulic, Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/process_creation/proc_creation_win_cmd_launched_with_hidden_start_flag.yml
+5bb68627-3198-40ca-b458-49f973db8752	Rundll32 Execution Without Parameters	Bartlomiej Czyz, Relativity	rules/windows/process_creation/proc_creation_win_rundll32_without_parameters.yml
+5bed80b6-b3e8-428e-a3ae-d3c757589e41	RDP over Reverse SSH Tunnel WFP	Samir Bousseaden	rules/windows/builtin/security/win_security_rdp_reverse_tunnel.yml
+5cdb711b-5740-4fb2-ba88-f7945027afac	Rundll32 UNC Path Execution	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_rundll32_unc_path.yml
+5df86130-4e95-4a54-90f7-26541b40aec2	Registry Modification to Hidden File Extension	frack113	rules/windows/registry/registry_set/registry_set_hidden_extention.yml
+5ef9853e-4d0e-4a70-846f-a9ca37d876da	Potential Credential Dumping Activity Via LSASS	Samir Bousseaden, Michael Haag	rules/windows/process_access/proc_access_win_lsass_memdump.yml
+612e47e9-8a59-43a6-b404-f48683f45bd6	ServiceDll Hijack	frack113	rules/windows/registry/registry_set/registry_set_servicedll_hijack.yml
+614cf376-6651-47c4-9dcc-6b9527f749f4	Suspicious Scheduled Task Update	Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/security/win_security_susp_scheduled_task_update.yml
+61a7697c-cb79-42a8-a2ff-5f0cdfae0130	Potential CobaltStrike Service Installations - Registry	Wojciech Lesicki	rules/windows/registry/registry_set/registry_set_cobaltstrike_service_installs.yml
+6360757a-d460-456c-8b13-74cf0e60cceb	Potential DLL Sideloading Via comctl32.dll	Nasreddine Bencherchali (Nextron Systems), Subhash Popuri (@pbssubhash)	rules/windows/image_load/image_load_side_load_comctl32.yml
+637f689e-b4a5-4a86-be0e-0100a0a33ba2	HackTool - EfsPotato Named Pipe Creation	Florian Roth (Nextron Systems)	rules/windows/pipe_created/pipe_created_hktl_efspotato.yml
+646ea171-dded-4578-8a4d-65e9822892e3	Process Memory Dump Via Comsvcs.DLL	Florian Roth (Nextron Systems), Modexp, Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/process_creation/proc_creation_win_rundll32_process_dump_via_comsvcs.yml
+65236ec7-ace0-4f0c-82fd-737b04fd4dcb	EVTX Created In Uncommon Location	D3F7A5105	rules/windows/file/file_event/file_event_win_create_evtx_non_common_locations.yml
+66b6be3d-55d0-4f47-9855-d69df21740ea	Local User Creation	Patrick Bareiss	rules/windows/builtin/security/win_security_user_creation.yml
+674202d0-b22a-4af4-ae5f-2eda1f3da1af	Bypass UAC Using Event Viewer	frack113	rules/windows/registry/registry_set/registry_set_bypass_uac_using_eventviewer.yml
+68578b43-65df-4f81-9a9b-92f32711a951	UAC Bypass Using Windows Media Player - File	Christian Burkard (Nextron Systems)	rules/windows/file/file_event/file_event_win_uac_bypass_wmp.yml
+68c8acb4-1b60-4890-8e82-3ddf7a6dba84	HH.EXE Execution	E.M. Anhaus (originally from Atomic Blue Detections, Dan Beavin), oscd.community	rules/windows/process_creation/proc_creation_win_hh_chm_execution.yml
+69bd9b97-2be2-41b6-9816-fb08757a4d1a	Potentially Suspicious Execution From Parent Process In Public Folder	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_execution_from_public_folder_as_parent.yml
+69ca12af-119d-44ed-b50f-a47af0ebc364	LSASS Process Memory Dump Creation Via Taskmgr.EXE	Swachchhanda Shrawan Poudel	rules/windows/file/file_event/file_event_win_taskmgr_lsass_dump.yml
+6b98b92b-4f00-4f62-b4fe-4d1920215771	Potential DLL Sideloading Of Non-Existent DLLs From System Folders	Nasreddine Bencherchali (Nextron Systems), SBousseaden	rules/windows/image_load/image_load_side_load_non_existent_dlls.yml
+724ea201-6514-4f38-9739-e5973c34f49a	Bypass UAC Using SilentCleanup Task	frack113, Nextron Systems	rules/windows/registry/registry_set/registry_set_bypass_uac_using_silentcleanup_task.yml
+72cd00d6-490c-4650-86ff-1d11f491daa1	Vulnerable Driver Load By Name	Nasreddine Bencherchali (Nextron Systems)	rules/windows/driver_load/driver_load_win_vuln_drivers_names.yml
+734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8	Remote PowerShell Session Host Process (WinRM)	Roberto Rodriguez @Cyb3rWard0g	rules/windows/process_creation/proc_creation_win_winrm_remote_powershell_session_process.yml
+749c9f5e-b353-4b90-a9c1-05243357ca4b	Potential Privilege Escalation via Local Kerberos Relay over LDAP	Elastic, @SBousseaden	rules/windows/builtin/security/account_management/win_security_susp_privesc_kerberos_relay_over_ldap.yml
+754ed792-634f-40ae-b3bc-e0448d33f695	Suspicious PowerShell Parent Process	Teymur Kheirkhabarov, Harish Segar	rules/windows/process_creation/proc_creation_win_powershell_susp_parent_process.yml
+76f55eaa-d27f-4213-9d45-7b0e4b60bbae	Service Reconnaissance Via Wmic.EXE	frack113, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wmic_recon_service.yml
+77564cc2-7382-438b-a7f6-395c2ae53b9a	Remote Thread Created In KeePass.EXE	Timon Hackenjos	rules/windows/create_remote_thread/create_remote_thread_win_keepass.yml
+782d6f3e-4c5d-4b8c-92a3-1d05fed72e63	RDP Port Forwarding Rule Added Via Netsh.EXE	Florian Roth (Nextron Systems), oscd.community	rules/windows/process_creation/proc_creation_win_netsh_port_forwarding_3389.yml
+79ce34ca-af29-4d0e-b832-fc1b377020db	Whoami.EXE Execution From Privileged Process	Florian Roth (Nextron Systems), Teymur Kheirkhabarov	rules/windows/process_creation/proc_creation_win_whoami_execution_from_high_priv_process.yml
+79df3f68-dccb-48e9-9171-b75cbc37c51d	Potential Lateral Movement via Windows Remote Shell	Liran Ravich	rules/windows/process_creation/proc_creation_win_winrshost_command_execution.yml
+7a3b6d1f-4a2b-4f8c-9d7e-e9f8cbf21a35	Potential JLI.dll Side-Loading	Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/image_load/image_load_side_load_jli.yml
+7aaaf4b8-e47c-4295-92ee-6ed40a6f60c8	Vulnerable Driver Load	Nasreddine Bencherchali (Nextron Systems)	rules/windows/driver_load/driver_load_win_vuln_drivers.yml
+7b449a5e-1db5-4dd0-a2dc-4e3a67282538	Hidden Local User Creation	Christian Burkard (Nextron Systems)	rules/windows/builtin/security/win_security_hidden_user_creation.yml
+7be5fb68-f9ef-476d-8b51-0256ebece19e	Suspicious Execution of Hostname	frack113	rules/windows/process_creation/proc_creation_win_hostname_execution.yml
+7c0dcd3d-acf8-4f71-9570-f448b0034f94	PsExec Service Child Process Execution as LOCAL SYSTEM	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_sysinternals_psexesvc_as_system.yml
+7cccd811-7ae9-4ebe-9afd-cb5c406b824b	Potential Execution of Sysinternals Tools	Markus Neis	rules/windows/process_creation/proc_creation_win_sysinternals_eula_accepted.yml
+7dc2dedd-7603-461a-bc13-15803d132355	Uncommon Child Process Of Conhost.EXE	omkar72	rules/windows/process_creation/proc_creation_win_conhost_susp_child_process.yml
+7f103213-a04e-4d59-8261-213dddf22314	MSSQL XPCmdshell Suspicious Execution	Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_audit_log.yml
+7f741dcf-fc22-4759-87b4-9ae8376676a2	Bypass UAC via Fodhelper.exe	E.M. Anhaus (originally from Atomic Blue Detections, Tony Lambert), oscd.community	rules/windows/process_creation/proc_creation_win_uac_bypass_fodhelper.yml
+80fc36aa-945e-4181-89f2-2f907ab6775d	UAC Bypass Using IEInstal - Process	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_ieinstal.yml
+81325ce1-be01-4250-944f-b4789644556f	Schedule Task Creation From Env Variable Or Potentially Suspicious Path Via Schtasks.EXE	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_schtasks_env_folder.yml
+81bcb81b-5b1f-474b-b373-52c871aaa7b1	Stop Windows Service Via Sc.EXE	Jakob Weinzettl, oscd.community, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_sc_stop_service.yml
+8202070f-edeb-4d31-a010-a26c72ac5600	Suspicious Process By Web Server Process	Thomas Patzke, Florian Roth (Nextron Systems), Zach Stanford @svch0st, Tim Shelton, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_webshell_susp_process_spawned_from_webserver.yml
+828af599-4c53-4ed2-ba4a-a9f835c434ea	Fax Service DLL Search Order Hijack	NVISO	rules/windows/image_load/image_load_side_load_ualapi.yml
+843544a7-56e0-4dcc-a44f-5cc266dd97d6	Meterpreter or Cobalt Strike Getsystem Service Installation - System	Teymur Kheirkhabarov, Ecco, Florian Roth (Nextron Systems)	rules/windows/builtin/system/service_control_manager/win_system_meterpreter_or_cobaltstrike_getsystem_service_installation.yml
+84c174ab-d3ef-481f-9c86-a50d0b8e3edb	PowerShell Get-Process LSASS in ScriptBlock	Florian Roth (Nextron Systems)	rules/windows/powershell/powershell_script/posh_ps_susp_getprocess_lsass.yml
+857c8db3-c89b-42fb-882b-f681c7cf4da2	Unsigned Image Loaded Into LSASS Process	Teymur Kheirkhabarov, oscd.community	rules/windows/image_load/image_load_lsass_unsigned_image_load.yml
+867356ee-9352-41c9-a8f2-1be690d78216	Potentially Suspicious Regsvr32 HTTP/FTP Pattern	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_regsvr32_network_pattern.yml
+869b9ca7-9ea2-4a5a-8325-e80e62f75445	Suspicious Child Process Of SQL Server	FPT.EagleEye Team, wagga	rules/windows/process_creation/proc_creation_win_mssql_susp_child_process.yml
+87911521-7098-470b-a459-9a57fc80bdfd	Sysmon Configuration Update	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_sysinternals_sysmon_config_update.yml
+88f680b8-070e-402c-ae11-d2914f2257f1	PowerShell Base64 Encoded IEX Cmdlet	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_powershell_base64_iex.yml
+89a9a0e0-f61a-42e5-8957-b1479565a658	UAC Bypass WSReset	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_wsreset_integrity_level.yml
+8a3038e8-9c9d-46f8-b184-66234a160f6f	Potential Remote Desktop Tunneling	Tim Rauch, Elastic (idea)	rules/windows/process_creation/proc_creation_win_susp_remote_desktop_tunneling.yml
+8a582fe2-0882-4b89-a82a-da6b2dc32937	Suspicious WmiPrvSE Child Process	Vadim Khrykov (ThreatIntel), Cyb3rEng, Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wmiprvse_susp_child_processes.yml
+8ac03a65-6c84-4116-acad-dc1558ff7a77	Sysmon Configuration Change	frack113	rules/windows/sysmon/sysmon_config_modification.yml
+8c3c76ca-8f8b-4b1d-aaf3-81aebcd367c9	Creation Exe for Service with Unquoted Path	frack113	rules/windows/file/file_event/file_event_win_creation_unquoted_service_path.yml
+8d63dadf-b91b-4187-87b6-34a1114577ea	Potential Remote SquiblyTwo Technique Execution	Markus Neis, Florian Roth, Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wmic_squiblytwo_bypass.yml
+8de1cbe8-d6f5-496d-8237-5f44a721c7a0	Whoami.EXE Execution Anomaly	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_whoami_parent_anomaly.yml
+8eef149c-bd26-49f2-9e5a-9b00e3af499b	Pass the Hash Activity 2	Dave Kennedy, Jeff Warren (method) / David Vassallo (rule)	rules/windows/builtin/security/account_management/win_security_pass_the_hash_2.yml
+90dcf730-1b71-4ae7-9ffc-6fcf62bd0132	Suspicious ZipExec Execution	frack113	rules/windows/process_creation/proc_creation_win_hktl_zipexec.yml
+92626ddd-662c-49e3-ac59-f6535f12d189	Scheduled Task Creation Via Schtasks.EXE	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_schtasks_creation.yml
+9386d78a-7207-4048-9c9f-a93a7c2d1c05	Code Execution via Pcwutl.dll	Julia Fomina, oscd.community	rules/windows/process_creation/proc_creation_win_lolbin_pcwutl.yml
+93a19907-d4f9-4deb-9f91-aac4692776a6	UAC Bypass Using .NET Code Profiler on MMC	Christian Burkard (Nextron Systems)	rules/windows/file/file_event/file_event_win_uac_bypass_dotnet_profiler.yml
+93d94efc-d7ad-4161-ad7d-1638c4f908d8	HackTool - Dumpert Process Dumper Default File	Florian Roth (Nextron Systems)	rules/windows/file/file_event/file_event_win_hktl_dumpert.yml
+941e5c45-cda7-4864-8cea-bbb7458d194a	Suspicious Remote Logon with Explicit Credentials	oscd.community, Teymur Kheirkhabarov @HeirhabarovT, Zach Stanford @svch0st, Tim Shelton	rules/windows/builtin/security/win_security_susp_logon_explicit_credentials.yml
+949f1ffb-6e85-4f00-ae1e-c3c5b190d605	Explorer Process Tree Break	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), @gott_cyber	rules/windows/process_creation/proc_creation_win_explorer_break_process_tree.yml
+94dc4390-6b7c-4784-8ffc-335334404650	Dump Ntds.dit To Suspicious Location	Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml
+96036718-71cc-4027-a538-d1587e0006a7	Windows Processes Suspicious Parent Directory	vburov	rules/windows/process_creation/proc_creation_win_susp_proc_wrong_parent.yml
+962fe167-e48d-4fd6-9974-11e5b9a5d6d1	LSASS Access From Non System Account	Roberto Rodriguez @Cyb3rWard0g	rules/windows/builtin/security/win_security_lsass_access_non_system_account.yml
+966315ef-c5e1-4767-ba25-fce9c8de3660	Suspicious Environment Variable Has Been Registered	Nasreddine Bencherchali (Nextron Systems)	rules/windows/registry/registry_set/registry_set_suspicious_env_variables.yml
+968eef52-9cff-4454-8992-1e74b9cbad6c	Reconnaissance Activity	Florian Roth (Nextron Systems), Jack Croock (method), Jonhnathan Ribeiro (improvements), oscd.community	rules/windows/builtin/security/win_security_susp_net_recon_activity.yml
+97a80ec7-0e2f-4d05-9ef4-65760e634f6b	Security Privileges Enumeration Via Whoami.EXE	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_whoami_priv_discovery.yml
+98767d61-b2e8-4d71-b661-e36783ee24c1	Gzip Archive Decode Via PowerShell	Hieu Tran	rules/windows/process_creation/proc_creation_win_powershell_decode_gzip.yml
+99b7460d-c9f1-40d7-a316-1f36f61d52ee	Cscript/Wscript Uncommon Script Extension Execution	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wscript_cscript_uncommon_extension_exec.yml
+9b0f8a61-91b2-464f-aceb-0527e0a45020	Potential COM Object Hijacking Via TreatAs Subkey - Registry	Kutepov Anton, oscd.community	rules/windows/registry/registry_set/registry_set_persistence_com_key_linking.yml
+9bd012ee-0dff-44d7-84a0-aa698cfd87a3	LSASS Memory Access by Tool With Dump Keyword In Name	Florian Roth (Nextron Systems)	rules/windows/process_access/proc_access_win_lsass_dump_keyword_image.yml
+9bd04a79-dabe-4f1f-a5ff-92430265c96b	Privilege Escalation via Named Pipe Impersonation	Tim Rauch, Elastic (idea)	rules/windows/process_creation/proc_creation_win_susp_priv_escalation_via_named_pipe.yml
+9c226817-8dc9-46c2-a58d-66655aafd7dc	Modify User Shell Folders Startup Value	frack113, Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/registry/registry_set/registry_set_susp_user_shell_folders.yml
+9e099d99-44c2-42b6-a6d8-54c3545cab29	HackTool - Mimikatz Kirbi File Creation	Florian Roth (Nextron Systems), David ANDRE	rules/windows/file/file_event/file_event_win_hktl_mimikatz_files.yml
+9e50a8b3-dd05-4eb8-9153-bdb6b79d50b0	Msxsl.EXE Execution	Timur Zinniatullin, oscd.community	rules/windows/process_creation/proc_creation_win_msxsl_execution.yml
+9e9a9002-56c4-40fd-9eff-e4b09bfa5f6c	DLL Load By System Process From Suspicious Locations	Nasreddine Bencherchali (Nextron Systems)	rules/windows/image_load/image_load_susp_dll_load_system_process.yml
+9f5c1d59-33be-4e60-bcab-85d2f566effd	Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs	Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/process_access/proc_access_win_susp_dbgcore_dbghelp_load.yml
+9fc51a3c-81b3-4fa7-b35f-7c02cf10fd2d	Usage Of Web Request Commands And Cmdlets	James Pemberton / @4A616D6573, Endgame, JHasenbusch, oscd.community, Austin Songer @austinsonger	rules/windows/process_creation/proc_creation_win_susp_web_request_cmd_and_cmdlets.yml
+a18dd26b-6450-46de-8c91-9659150cf088	Potentially Suspicious GrantedAccess Flags On LSASS	Florian Roth, Roberto Rodriguez, Dimitrios Slamaris, Mark Russinovich, Thomas Patzke, Teymur Kheirkhabarov, Sherif Eldeeb, James Dickenson, Aleksey Potapov, oscd.community	rules/windows/process_access/proc_access_win_lsass_susp_access_flag.yml
+a1a144b7-5c9b-4853-a559-2172be8d4a03	Remote Thread Creation In Uncommon Target Image	Florian Roth (Nextron Systems)	rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_target_image.yml
+a24e5861-c6ca-4fde-a93c-ba9256feddf0	Uncommon Process Access Rights For Target Image	Nasreddine Bencherchali (Nextron Systems), frack113	rules/windows/process_access/proc_access_win_susp_all_access_uncommon_target.yml
+a2863fbc-d5cb-48d5-83fb-d976d4b1743b	RDP Sensitive Settings Changed to Zero	Samir Bousseaden, David ANDRE, Roberto Rodriguez @Cyb3rWard0g, Nasreddine Bencherchali	rules/windows/registry/registry_set/registry_set_terminal_server_suspicious.yml
+a54f842a-3713-4b45-8c84-5f136fdebd3c	New PortProxy Registry Entry Added	Andreas Hunkeler (@Karneades)	rules/windows/registry/registry_event/registry_event_portproxy_registry_key.yml
+a5a2d357-1ab8-4675-a967-ef9990a59391	LSASS Process Memory Dump Files	Florian Roth (Nextron Systems)	rules/windows/file/file_event/file_event_win_lsass_default_dump_file_names.yml
+a743ceba-c771-4d75-97eb-8a90f7f4844c	UAC Bypass Using PkgMgr and DISM	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_pkgmgr_dism.yml
+a7c3d773-caef-227e-a7e7-c2f13c622329	Bad Opsec Defaults Sacrificial Processes With Improper Arguments	Oleg Kolesnikov @securonix invrep_de, oscd.community, Florian Roth (Nextron Systems), Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml
+ab37a6ec-6068-432b-a64e-2c7bf95b1d22	Scripting/CommandLine Process Spawned Regsvr32	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_regsvr32_susp_parent.yml
+ab9e3b40-0c85-4ba1-aede-455d226fd124	Suspicious Redirection to Local Admin Share	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_redirect_local_admin_share.yml
+af4c87ce-bdda-4215-b998-15220772e993	Suspicious Process Discovery With Get-Process	frack113	rules/windows/powershell/powershell_script/posh_ps_susp_get_process.yml
+b17ea6f7-6e90-447e-a799-e6c0a493d6ce	Shadow Copies Creation Using Operating Systems Utilities	Teymur Kheirkhabarov, Daniil Yugoslavskiy, oscd.community	rules/windows/process_creation/proc_creation_win_susp_shadow_copies_creation.yml
+b1ec66c6-f4d1-4b5c-96dd-af28ccae7727	New Generic Credentials Added Via Cmdkey.EXE	frack113, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_cmdkey_adding_generic_creds.yml
+b210394c-ba12-4f89-9117-44a2464b9511	SMB Create Remote File Admin Share	Jose Rodriguez (@Cyb3rPandaH), OTR (Open Threat Research)	rules/windows/builtin/security/win_security_smb_file_creation_admin_shares.yml
+b236190c-1c61-41e9-84b3-3fe03f6d76b0	Potential Regsvr32 Commandline Flag Anomaly	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_regsvr32_flags_anomaly.yml
+b29a93fb-087c-4b5b-a84d-ee3309e69d08	Manipulation of User Computer or Group Security Principals Across AD	frack113	rules/windows/powershell/powershell_script/posh_ps_directoryservices_accountmanagement.yml
+b3503044-60ce-4bf4-bbcb-e3db98788823	DLL Load via LSASS	Florian Roth (Nextron Systems)	rules/windows/registry/registry_event/registry_event_susp_lsass_dll_load.yml
+b447f7de-1e53-4cbf-bfb4-f1f6d0b04e4e	Suspicious Binaries and Scripts in Public Folder	The DFIR Report	rules/windows/file/file_event/file_event_win_susp_public_folder_extension.yml
+b5de0c9a-6f19-43e0-af4e-55ad01f550af	Unsigned DLL Loaded by Windows Utility	Swachchhanda Shrawan Poudel	rules/windows/image_load/image_load_susp_unsigned_dll.yml
+b655a06a-31c0-477a-95c2-3726b83d649d	Suspicious Userinit Child Process	Florian Roth (Nextron Systems), Samir Bousseaden (idea)	rules/windows/process_creation/proc_creation_win_susp_userinit_child.yml
+b697e69c-746f-4a86-9f59-7bfff8eab881	UAC Bypass Using Disk Cleanup	Christian Burkard (Nextron Systems)	rules/windows/process_creation/proc_creation_win_uac_bypass_cleanmgr.yml
+b6d235fc-1d38-4b12-adbe-325f06728f37	CMSTP App Paths Registry Key Modification	Nik Seetharaman	rules/windows/registry/registry_event/registry_event_cmstp_execution_by_registry.yml
+b6f91281-20aa-446a-b986-38a92813a18f	DLL Search Order Hijackig Via Additional Space in Path	frack113, Nasreddine Bencherchali (Nextron Systems)	rules/windows/file/file_event/file_event_win_dll_sideloading_space_path.yml
+b8fd0e93-ff58-4cbd-8f48-1c114e342e62	Windows Binaries Write Suspicious Extensions	Nasreddine Bencherchali (Nextron Systems)	rules/windows/file/file_event/file_event_win_shell_write_susp_files_extensions.yml
+b98d0db6-511d-45de-ad02-e82a98729620	Remotely Hosted HTA File Executed Via Mshta.EXE	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_mshta_http.yml
+b9d9cc83-380b-4ba3-8d8f-60c0e7e2930c	Suspicious PowerShell Encoded Command Patterns	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd_patterns.yml
+bb58aa4a-b80b-415a-a2c0-2f65a4c81009	Suspicious Desktopimgdownldr Command	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_desktopimgdownldr_susp_execution.yml
+bd8b828d-0dca-48e1-8a63-8a58ecf2644f	Group Membership Reconnaissance Via Whoami.EXE	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_whoami_groups_discovery.yml
+bdd8157d-8e85-4397-bb82-f06cc9c71dbb	UAC Bypass Using IEInstal - File	Christian Burkard (Nextron Systems)	rules/windows/file/file_event/file_event_win_uac_bypass_ieinstal.yml
+be344333-921d-4c4d-8bb8-e584cf584780	Potentially Suspicious Event Viewer Child Process	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_eventvwr_susp_child_process.yml
+bed2a484-9348-4143-8a8a-b801c979301c	Webshell Detection With Command Line Keywords	Florian Roth (Nextron Systems), Jonhnathan Ribeiro, Anton Kutepov, oscd.community, Chad Hudson, Matt Anderson	rules/windows/process_creation/proc_creation_win_webshell_recon_commands_and_processes.yml
+c248c896-e412-4279-8c15-1c558067b6fa	Enumerate All Information With Whoami.EXE	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_whoami_all_execution.yml
+c265cf08-3f99-46c1-8d59-328247057d57	User Added to Local Administrator Group	Florian Roth (Nextron Systems)	rules/windows/builtin/security/win_security_user_added_to_local_administrators.yml
+c30fb093-1109-4dc8-88a8-b30d11c95a5d	Whoami.EXE Execution With Output Option	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_whoami_output.yml
+c3a99af4-35a9-4668-879e-c09aeb4f2bdf	Rundll32 Execution With Uncommon DLL Extension	Tim Shelton, Florian Roth (Nextron Systems), Yassine Oukessou	rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml
+c74c0390-3e20-41fd-a69a-128f0275a5ea	Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_wusa_cab_files_extraction_from_susp_paths.yml
+c7da8edc-49ae-45a2-9e61-9fd860e4e73d	PUA - Sysinternals Tools Execution - Registry	Nasreddine Bencherchali (Nextron Systems)	rules/windows/registry/registry_set/registry_set_pua_sysinternals_susp_execution_via_eula.yml
+c7e91a02-d771-4a6d-a700-42587e0b1095	Network Connection Initiated By Regsvr32.EXE	Dmitriy Lifanov, oscd.community	rules/windows/network_connection/net_connection_win_regsvr32_network_activity.yml
+c8da0dfd-4ed0-4b68-962d-13c9c884384e	Potential Credential Dumping Via LSASS Process Clone	Florian Roth (Nextron Systems), Samir Bousseaden	rules/windows/process_creation/proc_creation_win_lsass_process_clone.yml
+ca2092a1-c273-4878-9b4b-0d60115bf5ea	Suspicious Encoded PowerShell Command Line	Florian Roth (Nextron Systems), Markus Neis, Jonhnathan Ribeiro, Daniil Yugoslavskiy, Anton Kutepov, oscd.community	rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd.yml
+ca8b77a9-d499-4095-b793-5d5f330d450e	PowerShell Credential Prompt	John Lambert (idea), Florian Roth (Nextron Systems)	rules/windows/powershell/powershell_script/posh_ps_prompt_credentials.yml
+cbec226f-63d9-4eca-9f52-dfb6652f24df	Suspicious Process Parents	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_parents.yml
+cbf93e5d-ca6c-4722-8bea-e9119007c248	CurrentVersion NT Autorun Keys Modification	Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split)	rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_currentversion_nt.yml
+cc7abbd0-762b-41e3-8a26-57ad50d2eea3	MSHTA Execution with Suspicious File Extensions	Diego Perez (@darkquassar), Markus Neis, Swisscom (Improve Rule), Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/process_creation/proc_creation_win_mshta_susp_execution.yml
+cd5cfd80-aa5f-44c0-9c20-108c4ae12e3c	New Firewall Rule Added Via Netsh.EXE	Markus Neis, Sander Wiebing	rules/windows/process_creation/proc_creation_win_netsh_fw_add_rule.yml
+cea72823-df4d-4567-950c-0b579eaf0846	Potential Dropper Script Execution Via WScript/CScript/MSHTA	Margaritis Dimitrios (idea), Florian Roth (Nextron Systems), oscd.community, Nasreddine Bencherchali (Nextron Systems), Dave Johnson	rules/windows/process_creation/proc_creation_win_wscript_cscript_mshta_dropper.yml
+cfeed607-6aa4-4bbd-9627-b637deb723c8	New or Renamed User Account with '$' Character	Ilyas Ochkov, oscd.community	rules/windows/builtin/security/win_security_new_or_renamed_user_account_with_dollar_sign.yml
+d08dd86f-681e-4a00-a92c-1db218754417	MSSQL XPCmdshell Option Change	Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml
+d0d2f720-d14f-448d-8242-51ff396a334e	HackTool - Generic Process Access	Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel	rules/windows/process_access/proc_access_win_hktl_generic_access.yml
+d21374ff-f574-44a7-9998-4a8c8bf33d7d	WmiPrvSE Spawned A Process	Roberto Rodriguez @Cyb3rWard0g	rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml
+d38d2fa4-98e6-4a24-aff1-410b0c9ad177	HackTool - UACMe Akagi Execution	Christian Burkard (Nextron Systems), Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_hktl_uacme.yml
+d522eca2-2973-4391-a3e0-ef0374321dae	Abused Debug Privilege by Arbitrary Parent Processes	Semanur Guneysu @semanurtg, oscd.community	rules/windows/process_creation/proc_creation_win_susp_abusing_debug_privilege.yml
+d75d6b6b-adb9-48f7-824b-ac2e786efe1f	Suspicious FromBase64String Usage On Gzip Archive - Process Creation	frack113	rules/windows/process_creation/proc_creation_win_powershell_frombase64string_archive.yml
+d797268e-28a9-49a7-b9a8-2f5039011c5c	Bypass UAC via WSReset.exe	E.M. Anhaus (originally from Atomic Blue Detections, Tony Lambert), oscd.community, Florian Roth	rules/windows/process_creation/proc_creation_win_uac_bypass_wsreset.yml
+d7bcd677-645d-4691-a8d4-7a5602b780d1	Potential PowerShell Command Line Obfuscation	Teymur Kheirkhabarov (idea), Vasiliy Burov (rule), oscd.community, Tim Shelton (fp)	rules/windows/process_creation/proc_creation_win_powershell_cmdline_special_characters.yml
+d7c75059-2901-4578-b209-8837fd31c6a8	Proxy Execution via Vshadow	David Faiss	rules/windows/process_creation/proc_creation_win_vshadow_exec.yml
+d99b79d2-0a6f-4f46-ad8b-260b6e17f982	Security Eventlog Cleared	Florian Roth (Nextron Systems)	rules/windows/builtin/security/win_security_audit_log_cleared.yml
+da2738f2-fadb-4394-afa7-0a0674885afa	Sdclt Child Processes	Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)	rules/windows/process_creation/proc_creation_win_sdclt_child_process.yml
+def8b624-e08f-4ae1-8612-1ba21190da6b	Outgoing Logon with New Credentials	Max Altgelt (Nextron Systems)	rules/windows/builtin/security/account_management/win_security_susp_logon_newcredentials.yml
+df69cb1d-b891-4cd9-90c7-d617d90100ce	Suspicious FromBase64String Usage On Gzip Archive - Ps Script	frack113	rules/windows/powershell/powershell_script/posh_ps_frombase64string_archive.yml
+dfb5b4e8-91d0-4291-b40a-e3b0d3942c45	Potential Persistence Via Shim Database Modification	frack113	rules/windows/registry/registry_set/registry_set_persistence_shim_database.yml
+e2e01011-5910-4267-9c3b-4149ed5479cf	Potential WWlib.DLL Sideloading	X__Junior (Nextron Systems)	rules/windows/image_load/image_load_side_load_wwlib.yml
+e31033fc-33f0-4020-9a16-faf9b31cbf08	PUA - Netcat Suspicious Execution	frack113, Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_pua_netcat.yml
+e32d4572-9826-4738-b651-95fa63747e8a	Base64 Encoded PowerShell Command Detected	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_powershell_frombase64string.yml
+e32f92d1-523e-49c3-9374-bdb13b46a3ba	Suspicious Mshta.EXE Execution Patterns	Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_mshta_susp_pattern.yml
+e52cb31c-10ed-4aea-bcb7-593c9f4a315b	UAC Bypass via Windows Firewall Snap-In Hijack	Tim Rauch, Elastic (idea)	rules/windows/process_creation/proc_creation_win_uac_bypass_hijacking_firwall_snap_in.yml
+e593cf51-88db-4ee1-b920-37e89012a3c9	Potentially Suspicious Rundll32 Activity	juju4, Jonhnathan Ribeiro, oscd.community, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_rundll32_susp_activity.yml
+e5ac86dd-2da1-454b-be74-05d26c769d7d	Windows Default Domain GPO Modification	Swachchhanda Shrawan Poudel (Nextron Systems)	rules/windows/builtin/security/win_security_default_domain_gpo_modification.yml
+e66779cc-383e-4224-a3a4-267eeb585c40	Bypass UAC via CMSTP	E.M. Anhaus (originally from Atomic Blue Detections, Endgame), oscd.community	rules/windows/process_creation/proc_creation_win_uac_bypass_cmstp.yml
+e6e88853-5f20-4c4a-8d26-cd469fd8d31f	Ntdsutil Abuse	Nasreddine Bencherchali (Nextron Systems)	rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse.yml
+e81528db-fc02-45e8-8e98-4e84aba1f10b	Network Connection Initiated Via Notepad.EXE	EagleEye Team	rules/windows/network_connection/net_connection_win_notepad.yml
+ec1d5e28-8f3b-4188-a6f8-6e8df81dc28e	WMI Persistence - Script Event Consumer	Thomas Patzke	rules/windows/process_creation/proc_creation_win_wmi_persistence_script_event_consumer.yml
+ed5d72a6-f8f4-479d-ba79-02f6a80d7471	Potential LethalHTA Technique Execution	Markus Neis	rules/windows/process_creation/proc_creation_win_mshta_lethalhta_technique.yml
+ed74fe75-7594-4b4b-ae38-e38e3fd2eb23	Outbound RDP Connections Over Non-Standard Tools	Markus Neis	rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml
+edadb1e5-5919-4e4c-8462-a9e643b02c4b	Process Memory Dump via RdrLeakDiag.EXE	Cedric MAURUGEON, Florian Roth (Nextron Systems), Swachchhanda Shrawan Poudel, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_rdrleakdiag_process_dumping.yml
+ee63c85c-6d51-4d12-ad09-04e25877a947	New Custom Shim Database Created	frack113, Nasreddine Bencherchali (Nextron Systems)	rules/windows/file/file_event/file_event_win_creation_new_shim_database.yml
+efdd8dd5-cee8-4e59-9390-7d4d5e4dd6f6	Suspicious Program Names	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_progname.yml
+f17211f1-1f24-4d0c-829f-31e28dc93cdd	Uncommon Svchost Command Line Parameter	Liran Ravich	rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml
+f1f3bf22-deb2-418d-8cce-e1a45e46a5bd	MMC20 Lateral Movement	@2xxeformyshirt (Security Risk Advisors) - rule; Teymur Kheirkhabarov (idea)	rules/windows/process_creation/proc_creation_win_mmc_mmc20_lateral_movement.yml
+f239b326-2f41-4d6b-9dfa-c846a60ef505	Password Dumper Remote Thread in LSASS	Thomas Patzke	rules/windows/create_remote_thread/create_remote_thread_win_susp_password_dumper_lsass.yml
+f2c64357-b1d2-41b7-849f-34d2682c0fad	Suspicious Command Patterns In Scheduled Task Creation	Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_schtasks_susp_pattern.yml
+f4bbd493-b796-416e-bbf2-121235348529	Non Interactive PowerShell Process Spawned	Roberto Rodriguez @Cyb3rWard0g (rule), oscd.community (improvements)	rules/windows/process_creation/proc_creation_win_powershell_non_interactive_execution.yml
+f57f8d16-1f39-4dcb-a604-6c73d9b54b3d	Sensitive File Access Via Volume Shadow Copy Backup	Max Altgelt (Nextron Systems), Tobias Michalski (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_sensitive_file_access_shadowcopy.yml
+f5d19838-41b5-476c-98d8-ba8af4929ee2	LOL-Binary Copied From System Directory	Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_copy_system_dir_lolbin.yml
+f62176f3-8128-4faa-bf6c-83261322e5eb	Malicious PowerShell Keywords	Sean Metcalf (source), Florian Roth (Nextron Systems)	rules/windows/powershell/powershell_script/posh_ps_malicious_keywords.yml
+fb843269-508c-4b76-8b8d-88679db22ce7	Suspicious Execution of Powershell with Base64	frack113	rules/windows/process_creation/proc_creation_win_powershell_encode.yml
+fc4f4817-0c53-4683-a4ee-b17a64bc1039	Suspicious Desktopimgdownldr Target File	Florian Roth (Nextron Systems)	rules/windows/file/file_event/file_event_win_susp_desktopimgdownldr_file.yml
+fdfcbd78-48f1-4a4b-90ac-d82241e368c5	PsExec Service Execution	Thomas Patzke, Romaissa Adjailia, Florian Roth (Nextron Systems)	rules/windows/process_creation/proc_creation_win_sysinternals_psexesvc.yml
+fe21810c-2a8c-478f-8dd3-5a287fb2a0e0	Suspicious Scripting in a WMI Consumer	Florian Roth (Nextron Systems), Jonhnathan Ribeiro	rules/windows/wmi_event/sysmon_wmi_susp_scripting.yml
+fe3ac066-98bb-432a-b1e7-a5229cb39d4a	Malicious Named Pipe Created	Florian Roth (Nextron Systems), blueteam0ps, elhoim	rules/windows/pipe_created/pipe_created_susp_malicious_namedpipes.yml
+fecfd1a1-cc78-4313-a1ea-2ee2e8ec27a7	PowerShell Logging Disabled Via Registry Key Tampering	frack113	rules/windows/registry/registry_set/registry_set_powershell_logging_disabled.yml
+ffa6861c-4461-4f59-8a41-578c39f3f23e	LSASS Dump Keyword In CommandLine	E.M. Anhaus, Tony Lambert, oscd.community, Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_lsass_dmp_cli_keywords.yml
+fff9d2b7-e11c-4a69-93d3-40ef66189767	Suspicious Copy From or To System Directory	Florian Roth (Nextron Systems), Markus Neis, Tim Shelton (HAWK.IO), Nasreddine Bencherchali (Nextron Systems)	rules/windows/process_creation/proc_creation_win_susp_copy_system_dir.yml
